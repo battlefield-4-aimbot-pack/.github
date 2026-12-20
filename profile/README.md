@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--# 🎯 battlefield 4 aimbot pack - Aimbot, Silent Aim & Triggerbot for Battlefield 4
 
